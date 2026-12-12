@@ -1,0 +1,31 @@
+### Theta EdgeCloud, in the open.
+
+ThetaPollinator Research builds and publishes its Theta EdgeCloud work here: network and hardware dashboards, capacity and pricing datasets, and the notes on how each one was built. Everything is cloneable, labelled measured or modelled, and open to correction by anyone who has better data.
+
+**[thetapollinator.org](https://www.thetapollinator.org)** · **[@thetapollinator](https://x.com/thetapollinator)**
+
+## What gets published
+
+| Repository | What is in it | State |
+|---|---|---|
+| [tec-dashboards](https://github.com/ThetaPollinator/tec-dashboards) | Self-contained HTML dashboards, the datasets behind them, dated update notes | Open, first artifacts loading |
+| [.github](https://github.com/ThetaPollinator/.github) | This page, org profile and policies | Live |
+
+## How we work
+
+- Every number carries a label: **measured**, **derived**, **modelled** or **estimate**, printed next to the number inside the artifact.
+- If a figure cannot be regenerated from files in the repo, it is a claim, not a number.
+- Datasets are append-only dated snapshots. Corrections are new files plus a note, never an edit.
+- No credentials, no private customer names, no personal data. Public chain and public dashboard data only.
+
+## Contributing
+
+Fork, branch, pull request. Issues are open, and discussion belongs in Discussions. See `CONTRIBUTING.md` in the dashboards repo for what merges and what gets closed.
+
+## Maintainers
+
+- [@BonesNasty](https://github.com/BonesNasty) (Lee P. Mannion), founder
+
+## Not affiliated
+
+ThetaPollinator Research is independent. Theta, Theta Network, Theta EdgeCloud and Theta Labs are trademarks of their respective owners. Nothing published here is reviewed, endorsed or approved by Theta Labs.
