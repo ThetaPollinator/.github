@@ -10,7 +10,12 @@ ThetaPollinator Research builds and publishes its Theta EdgeCloud work here: net
 |---|---|---|
 | [tec-dashboards](https://github.com/ThetaPollinator/tec-dashboards) | Self-contained HTML dashboards, the datasets behind them, dated update notes | Open, first artifacts loading |
 | [tec-launchpad](https://github.com/ThetaPollinator/tec-launchpad) | Hermes plugin and skill: live-sized open-model catalog, TEC GPU matching, pipelines, guarded deploy | v0.2.0, on-demand API and MCP wired |
+| [hermes-theta-edge-node](https://github.com/ThetaPollinator/hermes-theta-edge-node) | Hermes Desktop plugin: install, run and monitor a Theta Edge Node, track rewards and wallet | v0.3.0 |
 | [.github](https://github.com/ThetaPollinator/.github) | This page, org profile and policies | Live |
+
+## Brand system
+
+One visual language for every repo and plugin cover: palette, type, layout and asset log in [brand/BRAND.md](brand/BRAND.md), tokens in [brand/brand.json](brand/brand.json), swatches in [brand/palette.png](brand/palette.png).
 
 ## How we work
 

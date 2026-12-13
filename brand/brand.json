@@ -1,0 +1,47 @@
+{
+  "name": "ThetaPollinator brand system",
+  "version": "1.0.0",
+  "updated": "2026-12-12",
+  "colors": {
+    "ink": "#04020C",
+    "indigo": "#0B1026",
+    "violet": "#8B5CF6",
+    "magenta": "#E040FB",
+    "cyan": "#78F0FF",
+    "ember": "#FF7A18",
+    "gold": "#F5C451",
+    "paper": "#FFFFFF",
+    "muted": "#B9A7FF"
+  },
+  "theta_anchors": {
+    "navy": "#000022",
+    "gold": "#FFC107",
+    "cyan": "#00E5FF",
+    "ember": "#E8702A"
+  },
+  "type": {
+    "display": {"family": "Impact", "size": 126, "case": "upper"},
+    "subtitle": {"family": "Bahnschrift", "size": 27, "tracking": 3, "case": "upper"},
+    "label": {"family": "Consolas", "size": 15, "tracking": 3, "case": "upper"}
+  },
+  "layout": {
+    "canvas": [1600, 800],
+    "margin": 72,
+    "title": [72, 604],
+    "subtitle_offset": 150,
+    "brand_tag": [72, 56],
+    "logo": {"right": 1528, "top": 44, "heights": {"theta": 60, "edgecloud": 46}},
+    "disclaimer_y": 712,
+    "version_y": 738,
+    "icon": 512
+  },
+  "glow": {"blur": 14, "color": "#E040FB"},
+  "rules": [
+    "Art has no text; type is composited.",
+    "Bottom third stays dark for type.",
+    "Magenta is light, not fill.",
+    "One accent per surface.",
+    "Official marks unmodified and screen-blended.",
+    "Every cover carries NOT AFFILIATED WITH THETA LABS."
+  ]
+}
