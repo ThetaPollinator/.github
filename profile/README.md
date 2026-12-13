@@ -9,6 +9,7 @@ ThetaPollinator Research builds and publishes its Theta EdgeCloud work here: net
 | Repository | What is in it | State |
 |---|---|---|
 | [tec-dashboards](https://github.com/ThetaPollinator/tec-dashboards) | Self-contained HTML dashboards, the datasets behind them, dated update notes | Open, first artifacts loading |
+| [tec-launchpad](https://github.com/ThetaPollinator/tec-launchpad) | Hermes plugin and skill: live-sized open-model catalog, TEC GPU matching, pipelines, guarded deploy | v0.2.0, on-demand API and MCP wired |
 | [.github](https://github.com/ThetaPollinator/.github) | This page, org profile and policies | Live |
 
 ## How we work
@@ -24,7 +25,7 @@ Fork, branch, pull request. Issues are open, and discussion belongs in Discussio
 
 ## Maintainers
 
-- [@BonesNasty](https://github.com/BonesNasty) (Lee P. Mannion), founder
+- [@BonesNasty](https://github.com/BonesNasty) founder
 
 ## Not affiliated
 
