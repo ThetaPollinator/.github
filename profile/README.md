@@ -1,4 +1,4 @@
-![ThetaPollinator Research](profile/banner.png)
+![ThetaPollinator Research](banner.png)
 
 ### Theta EdgeCloud, in the open.
 
@@ -17,7 +17,7 @@ ThetaPollinator Research builds and publishes its Theta EdgeCloud work here: net
 
 ## Brand system
 
-One visual language for every repo and plugin cover: palette, type, layout and asset log in [brand/BRAND.md](brand/BRAND.md), tokens in [brand/brand.json](brand/brand.json), swatches in [brand/palette.png](brand/palette.png).
+One visual language for every repo and plugin cover: palette, type, layout and asset log in [brand/BRAND.md](https://github.com/ThetaPollinator/.github/blob/main/brand/BRAND.md), tokens in [brand/brand.json](https://github.com/ThetaPollinator/.github/blob/main/brand/brand.json), swatches in [brand/palette.png](https://github.com/ThetaPollinator/.github/blob/main/brand/palette.png).
 
 ## How we work
 
