@@ -62,6 +62,13 @@ Official Theta and Theta EdgeCloud marks are used unmodified and screen-blended 
 | Ace desktop wallpaper | thetapollinator-org `brand/wallpapers/ace` | `ace-wallpaper-5472x3072.png` | 5472×3072, 16,977,321 B | `689c0806f3e2381e` | krea-3 job `0f9c5abf`, 2026-12-22 |
 | Ace desktop wallpaper 4K | same | `ace-wallpaper-3840x2160.png` | 3840×2160, 8,567,479 B | `e2aae02176d0e615` | Lanczos downscale of the 5472 master |
 | Org page hero | ThetaPollinator/.github | `profile/banner.png` | 1600×800, 1,647,069 B | `6907dd6441079745` | concepts/55 `swarm-river-aisle.png` (krea-3 job `0db3b002`, 2026-12-18), Lee's pick 2026-12-22 |
+| X profile header | thetapollinator-org `brand/x-header` | `theta-x-header-3000x1200.png` | 3000×1200, 3,944,278 B | `88cba68690dadf05` | same base `krea_krea-3_20261218_113222_0db3b002.png`, 5:2 per X's 2026-12-16 unified banner ratio; lockup kept inside X's official safe-zone template |
+| X profile header (light copy) | same | `theta-x-header-1500x600.png` | 1500×600, 1,100,750 B | `d51153e6abf6126d` | Lanczos half of the 3000×1200 master |
+| X profile photo 01 doorway | same `x-header/avatars` | `avatar-01-doorway-400.png` | 400×400, 287,698 B | `70fbe5658b35c8ab` | raw crop of the same base; 60 px vignette |
+| X profile photo 02 swarm river | same | `avatar-02-swarm-river-400.png` | 400×400, 314,229 B | `7993130458ddf0d9` | raw crop of the same base |
+| X profile photo 03 corridor | same | `avatar-03-corridor-400.png` | 400×400, 290,189 B | `1dcb5ecb1676fddc` | raw crop of the same base |
+| X profile photo 04 bee aisle | same | `avatar-04-bee-aisle-400.png` | 400×400, 206,994 B | `e219b6e67d2f9d36` | `avatar-org-1000.png` screened over blurred aisle |
+| X profile photo 05 theta mark | same | `avatar-05-theta-mark-400.png` | 400×400, 56,779 B | `c33f76242a203788` | official Theta neon sign on ink, faint aisle ghost |
 
 ## Checklist for a new repo or plugin
 
