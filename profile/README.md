@@ -1,3 +1,5 @@
+![ThetaPollinator Research](profile/banner.png)
+
 ### Theta EdgeCloud, in the open.
 
 ThetaPollinator Research builds and publishes its Theta EdgeCloud work here: network and hardware dashboards, capacity and pricing datasets, and the notes on how each one was built. Everything is cloneable, labelled measured or modelled, and open to correction by anyone who has better data.

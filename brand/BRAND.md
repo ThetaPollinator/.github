@@ -59,6 +59,9 @@ Official Theta and Theta EdgeCloud marks are used unmodified and screen-blended 
 | Launchpad icon | same | `assets/icon.png` | 512×512 | — | crop |
 | Dashboards cover | ThetaPollinator/tec-dashboards | `assets/cover.png` | 1600×800, 1,541,037 B | `0200b19b81f94f64` | krea-3 job `5889b571`, 2026-12-12 |
 | Dashboards icon | same | `assets/icon.png` | 512×512 | — | crop |
+| Ace desktop wallpaper | thetapollinator-org `brand/wallpapers/ace` | `ace-wallpaper-5472x3072.png` | 5472×3072, 16,977,321 B | `689c0806f3e2381e` | krea-3 job `0f9c5abf`, 2026-12-22 |
+| Ace desktop wallpaper 4K | same | `ace-wallpaper-3840x2160.png` | 3840×2160, 8,567,479 B | `e2aae02176d0e615` | Lanczos downscale of the 5472 master |
+| Org page hero | ThetaPollinator/.github | `profile/banner.png` | 1600×800, 1,647,069 B | `6907dd6441079745` | concepts/55 `swarm-river-aisle.png` (krea-3 job `0db3b002`, 2026-12-18), Lee's pick 2026-12-22 |
 
 ## Checklist for a new repo or plugin
 
